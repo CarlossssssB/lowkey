@@ -21,6 +21,19 @@
     return;
   }
 
+  // ---------- Menú lateral en pantallas chicas ----------
+  const menuBtn = $('menuBtn'), lateral = $('lateral');
+  menuBtn.addEventListener('click', () => {
+    const abierto = menuBtn.getAttribute('aria-expanded') === 'true';
+    menuBtn.setAttribute('aria-expanded', String(!abierto));
+    lateral.classList.toggle('abierto', !abierto);
+  });
+  lateral.addEventListener('click', (e) => {
+    if (e.target.tagName !== 'A') return;
+    menuBtn.setAttribute('aria-expanded', 'false');
+    lateral.classList.remove('abierto');
+  });
+
   // ---------- Filtros ----------
   document.querySelectorAll('.segmentado').forEach((grupo) => {
     grupo.addEventListener('click', (e) => {
@@ -122,32 +135,54 @@
     return series;
   }
 
+  function medidor(el, valor, detalle) {
+    if (valor === null) return vacio(el);
+    el.innerHTML = `<svg viewBox="0 0 200 118" role="img" aria-label="${valor} % ve cerrajería en el logo">
+      <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#e6e9ed" stroke-width="26"/>
+      <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#eb6834" stroke-width="26" pathLength="100" stroke-dasharray="${valor} 100" data-tip-t="Ven cerrajería en el logo" data-tip-d="${detalle} (${valor} %)" tabindex="0"/>
+      <text x="100" y="96" text-anchor="middle" class="val">${valor} %</text>
+      <text x="20" y="116" text-anchor="middle" class="min">0 %</text>
+      <text x="180" y="116" text-anchor="middle" class="min">100 %</text>
+    </svg>`;
+  }
+
+  const COLORES_DONA = ['#2a78d6', '#eb6834', '#1baf7a', '#eda100'];
+  function dona(el, items, total) {
+    if (!total) return vacio(el);
+    let acumulado = 0;
+    const arcos = items.map((i, k) => {
+      const largo = Math.max(0, i.p - (i.p > 0 && i.p < 100 ? 1.2 : 0));
+      const arco = i.p ? `<circle cx="21" cy="21" r="15.915" fill="none" stroke="${COLORES_DONA[k]}" stroke-width="7" stroke-dasharray="${largo} ${100 - largo}" stroke-dashoffset="${25 - acumulado}" data-tip-t="${i.op}" data-tip-d="${i.n} de ${total} personas (${i.p} %)" tabindex="0"/>` : '';
+      acumulado += i.p;
+      return arco;
+    }).join('');
+    const lista = items.map((i, k) => `<li><i style="background:${COLORES_DONA[k]}"></i><span></span><b>${i.p} %</b></li>`).join('');
+    el.innerHTML = `<svg viewBox="0 0 42 42" role="img" aria-label="Distribución del significado del eslogan">${arcos}</svg><ul>${lista}</ul>`;
+    el.querySelectorAll('li span').forEach((s, k) => { s.textContent = items[k].op; });
+  }
+
   // ---------- Pintar todo ----------
   function pintar() {
     const f = filtrados();
     const n = f.length;
 
-    // KPIs
+    // KPIs, medidor y dona
     $('k-n').textContent = n;
-    $('k-n-s').textContent = n === datos.length ? 'respuestas simuladas' : `de ${datos.length} respuestas simuladas`;
     const logo = f.filter((d) => d.p2_logo_vende === 'Servicios de cerrajería').length;
-    $('k-logo').textContent = n ? pct(logo, n) + ' %' : '—';
     const esl = f.map((d) => d.p4_eslogan_facil);
-    $('k-esl').textContent = n ? fmt1(prom(esl)) + ' / 5' : '—';
-    $('k-esl-s').textContent = n ? `${pct(esl.filter((v) => v >= 4).length, n)} % lo calificó con 4 o 5` : '';
+    $('k-esl').textContent = n ? fmt1(prom(esl)) : '—';
     const int = f.map((d) => d.p6_interes_seguimiento);
-    $('k-int').textContent = n ? fmt1(prom(int)) + ' / 5' : '—';
-    $('k-int-s').textContent = n ? `${pct(int.filter((v) => v >= 4).length, n)} % lo calificó con 4 o 5` : '';
+    $('k-int').textContent = n ? fmt1(prom(int)) : '—';
+    medidor($('g-medidor'), n ? pct(logo, n) : null, `${logo} de ${n} personas`);
+    dona($('g-dona'), contar(f, 'p5_eslogan_significa', OPC.p5), n);
 
     // Gráficas de opción
     barras($('g-logo'), contar(f, 'p2_logo_vende', OPC.p2), n, { destacar: 'Servicios de cerrajería' });
     barras($('g-transmite'), contar(f, 'p3_logo_transmite', OPC.p3), n);
     barras($('g-nombre'), contar(f, 'p1_nombre', OPC.p1), n);
-    barras($('g-significa'), contar(f, 'p5_eslogan_significa', OPC.p5), n);
 
     // Escalas 1 a 5
     escala($('g-eslogan'), [{ nombre: 'Todas las respuestas', clase: '', valores: esl }], n);
-    $('prom-esl').textContent = n ? ` · Promedio: ${fmt1(prom(esl))} / 5` : '';
     escala($('g-interes'), [
       { nombre: 'Han necesitado cerrajero', clase: 'naranja', valores: f.filter((d) => d.necesito_cerrajero === 'Sí').map((d) => d.p6_interes_seguimiento) },
       { nombre: 'No han necesitado', clase: '', valores: f.filter((d) => d.necesito_cerrajero === 'No').map((d) => d.p6_interes_seguimiento) },

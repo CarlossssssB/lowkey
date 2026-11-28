@@ -3,138 +3,166 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LowKey · Dashboard de la encuesta</title>
-<meta name="description" content="Dashboard de práctica con respuestas simuladas sobre la percepción de la marca y la web de LowKey, cerrajería en Tijuana.">
+<title>LowKey · Panel de la encuesta</title>
+<meta name="description" content="Panel de práctica con respuestas simuladas sobre la percepción de la marca y la web de LowKey, cerrajería en Tijuana.">
 <meta name="theme-color" content="#0b1b2b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;0,800;1,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-<header class="cabecera">
-  <div class="contenedor cab-in">
-    <div>
-      <p class="logo" aria-label="LowKey">Low<span>Key</span></p>
+<div class="app">
+  <header class="barra">
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="lateral" aria-label="Mostrar menú">
+      <span class="cuadros" aria-hidden="true"></span>
+    </button>
+    <span class="app-nombre">LowKey <b>Analytics</b></span>
+    <span class="barra-centro">Encuesta web 2026</span>
+  </header>
+
+  <nav class="lateral" id="lateral" aria-label="Navegación del panel">
+    <p class="lat-t">Mi espacio de trabajo</p>
+    <div class="lat-grupo">
+      <p class="lat-cab">Paneles</p>
+      <a class="activo" href="#inicio">Encuesta web 2026</a>
+    </div>
+    <div class="lat-grupo">
+      <p class="lat-cab">Secciones</p>
+      <a href="#t-marca">Marca y logotipo</a>
+      <a href="#t-eslogan">Eslogan</a>
+      <a href="#t-servicio">Seguimiento del servicio</a>
+      <a href="#t-cambios">Cambios al formulario</a>
+      <a href="#t-tabla">Respuestas</a>
+    </div>
+    <div class="lat-grupo">
+      <p class="lat-cab">Conjunto de datos</p>
+      <span class="dataset">respuestas.json <em>simulado</em></span>
+    </div>
+  </nav>
+
+  <main class="lienzo" id="inicio">
+    <div class="encabezado">
       <h1>Encuesta: percepción de la marca y de la web</h1>
-      <p class="eslogan">Keep it Lowkey. Keep it Locked.</p>
+      <span class="sello">Datos simulados · práctica universitaria</span>
     </div>
-    <div class="aviso" role="note">
-      <b>Datos simulados</b>
-      <span>Práctica universitaria. Las respuestas fueron generadas para el ejercicio y no son de personas reales.</span>
-    </div>
-  </div>
-</header>
 
-<main class="contenedor">
-  <section class="filtros" aria-label="Filtros">
-    <div class="filtro">
-      <span class="filtro-t" id="f-seg">Segmento</span>
-      <div class="segmentado" role="group" aria-labelledby="f-seg" data-filtro="segmento">
-        <button type="button" data-valor="todos" aria-pressed="true">Todos</button>
-        <button type="button" data-valor="Sí" aria-pressed="false">Han necesitado cerrajero</button>
-        <button type="button" data-valor="No" aria-pressed="false">No han necesitado</button>
+    <section class="filtros" aria-label="Filtros">
+      <div class="filtro">
+        <span class="filtro-t" id="f-seg">Segmento</span>
+        <div class="segmentado" role="group" aria-labelledby="f-seg" data-filtro="segmento">
+          <button type="button" data-valor="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-valor="Sí" aria-pressed="false">Han necesitado cerrajero</button>
+          <button type="button" data-valor="No" aria-pressed="false">No han necesitado</button>
+        </div>
       </div>
-    </div>
-    <div class="filtro">
-      <span class="filtro-t" id="f-edad">Edad</span>
-      <div class="segmentado" role="group" aria-labelledby="f-edad" data-filtro="edad">
-        <button type="button" data-valor="todas" aria-pressed="true">Todas</button>
-        <button type="button" data-valor="18-24" aria-pressed="false">18-24</button>
-        <button type="button" data-valor="25-34" aria-pressed="false">25-34</button>
-        <button type="button" data-valor="35-44" aria-pressed="false">35-44</button>
-        <button type="button" data-valor="45+" aria-pressed="false">45+</button>
+      <div class="filtro">
+        <span class="filtro-t" id="f-edad">Edad</span>
+        <div class="segmentado" role="group" aria-labelledby="f-edad" data-filtro="edad">
+          <button type="button" data-valor="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-valor="18-24" aria-pressed="false">18-24</button>
+          <button type="button" data-valor="25-34" aria-pressed="false">25-34</button>
+          <button type="button" data-valor="35-44" aria-pressed="false">35-44</button>
+          <button type="button" data-valor="45+" aria-pressed="false">45+</button>
+        </div>
       </div>
+    </section>
+
+    <div class="mosaicos">
+      <!-- Fila 1 -->
+      <article class="mosaico logo-m" aria-label="LowKey, cerrajería en Tijuana">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="28" width="36" height="28" rx="6" fill="#0b1b2b"/><path d="M22 28v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#0b1b2b" stroke-width="6"/><circle cx="32" cy="40" r="4" fill="#f97316"/><rect x="30" y="42" width="4" height="7" rx="2" fill="#f97316"/></svg>
+        <p>Low<span>Key</span></p>
+        <small>Keep it Lowkey. Keep it Locked.</small>
+      </article>
+      <article class="mosaico" id="t-marca">
+        <h2>Ven cerrajería en el logo</h2>
+        <div class="medidor" id="g-medidor"></div>
+      </article>
+      <article class="mosaico">
+        <h2>Significado del eslogan</h2>
+        <div class="dona" id="g-dona"></div>
+      </article>
+      <article class="mosaico kpi"><h2>Respuestas</h2><p class="sub">Simuladas</p><p class="kpi-v" id="k-n">—</p></article>
+      <article class="mosaico kpi"><h2>Eslogan fácil de recordar</h2><p class="sub">Promedio de 1 a 5</p><p class="kpi-v" id="k-esl">—</p></article>
+      <article class="mosaico kpi"><h2>Interés en ver su servicio</h2><p class="sub">Promedio de 1 a 5</p><p class="kpi-v" id="k-int">—</p></article>
+
+      <!-- Fila 2 -->
+      <article class="mosaico ancho3">
+        <h2>P2 · Al ver el logotipo, ¿qué crees que vendemos?</h2>
+        <p class="leyenda"><i class="mu naranja"></i>Respuesta correcta <i class="mu gris"></i>Otras respuestas</p>
+        <div class="barras" id="g-logo"></div>
+      </article>
+      <article class="mosaico ancho3" id="t-servicio">
+        <h2>P6 · Del 1 al 5, ¿qué tan interesante es pedir y ver el estado de un servicio desde la página?</h2>
+        <p class="leyenda"><i class="mu naranja"></i>Han necesitado cerrajero <i class="mu azul"></i>No han necesitado</p>
+        <div class="columnas doble" id="g-interes"></div>
+        <p class="nota">% dentro de cada grupo · 1 = nada interesante · 5 = muy interesante</p>
+      </article>
+
+      <!-- Fila 3 -->
+      <article class="mosaico ancho2">
+        <h2>P3 · ¿Qué te transmite el logotipo?</h2>
+        <p class="nota">Hasta 3 opciones · % de personas</p>
+        <div class="barras" id="g-transmite"></div>
+      </article>
+      <article class="mosaico ancho2">
+        <h2>P1 · ¿Qué te viene a la mente con el nombre “LowKey”?</h2>
+        <div class="barras" id="g-nombre"></div>
+      </article>
+      <article class="mosaico ancho2" id="t-eslogan">
+        <h2>P4 · Del 1 al 5, ¿qué tan fácil es recordar y pronunciar el eslogan?</h2>
+        <p class="nota">1 = muy difícil · 5 = muy fácil · % de personas</p>
+        <div class="columnas" id="g-eslogan"></div>
+      </article>
+
+      <!-- Fila 4 -->
+      <article class="mosaico ancho3 hallazgos">
+        <h2>Lo que dicen los datos</h2>
+        <ul id="hallazgos"></ul>
+      </article>
+      <article class="mosaico ancho3">
+        <h2>Comentarios (simulados)</h2>
+        <ul class="comentarios" id="comentarios"></ul>
+      </article>
+
+      <!-- Fila 5 -->
+      <article class="mosaico ancho6" id="t-cambios">
+        <h2>Cambios al formulario</h2>
+        <p class="nota">Varias preguntas eran abiertas o ambiguas y no se podían graficar. Así quedaron y por qué.</p>
+        <div class="tabla-scroll">
+          <table class="tabla">
+            <thead><tr><th>N.º</th><th>Pregunta original</th><th>Pregunta nueva</th><th>Motivo</th></tr></thead>
+            <tbody>
+              <tr><td>P1</td><td>¿Qué se te viene a la mente al escuchar nuestro nombre?</td><td>¿Qué te viene a la mente con el nombre “LowKey”? (opción múltiple)</td><td>Era abierta; con opciones se puede contar y comparar.</td></tr>
+              <tr><td>P2</td><td>Al observar nuestro logotipo ¿Qué crees que vendemos?</td><td>Igual, con opciones: cerrajería, seguridad para el hogar, ropa, tecnología, no sabría decir.</td><td>Mide qué tan claro comunica el logo el giro del negocio.</td></tr>
+              <tr><td>P3</td><td>¿Qué sientes o que transmite leer nuestro logo?</td><td>¿Qué te transmite el logotipo? (elige hasta 3)</td><td>“Leer” un logo no tiene sentido y mezclaba dos preguntas; ahora son atributos medibles.</td></tr>
+              <tr><td>P4</td><td>¿Qué tan fácil te parece recordar y pronunciar nuestro eslogan?</td><td>Del 1 al 5, ¿qué tan fácil es recordar y pronunciar el eslogan?</td><td>Faltaba la escala; se muestra el eslogan para que todos evalúen lo mismo.</td></tr>
+              <tr><td>P5</td><td>¿Que significado le das a nuestro eslogan con tus propias palabras?</td><td>¿Qué significa para ti el eslogan? (opción múltiple)</td><td>Respuesta abierta difícil de agrupar; las opciones salen de las interpretaciones más comunes.</td></tr>
+              <tr><td>P6</td><td>Del 1 al 5 ¿Que tan interesante te parece poder solicitar y ver el estado de un servicio desde la pagina?</td><td>Sin cambios (solo ortografía).</td><td>Ya tenía escala clara.</td></tr>
+              <tr><td>Nueva</td><td>—</td><td>Rango de edad</td><td>Permite filtrar el panel por edad.</td></tr>
+              <tr><td>Nueva</td><td>—</td><td>¿Has necesitado un cerrajero en el último año?</td><td>Separa a quien ya vivió el problema de quien no.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="mosaico ancho6" id="t-tabla">
+        <details>
+          <summary><h2>Ver todas las respuestas <span id="n-tabla"></span></h2></summary>
+          <div class="tabla-scroll">
+            <table class="tabla datos">
+              <thead><tr><th>#</th><th>Fecha</th><th>Edad</th><th>Necesitó cerrajero</th><th>P1 Nombre</th><th>P2 Logo</th><th>P3 Transmite</th><th>P4</th><th>P5 Eslogan</th><th>P6</th></tr></thead>
+              <tbody id="tabla"></tbody>
+            </table>
+          </div>
+        </details>
+      </article>
     </div>
-  </section>
 
-  <section class="kpis" aria-label="Indicadores principales">
-    <article class="kpi"><p class="kpi-t">Respuestas</p><p class="kpi-v" id="k-n">—</p><p class="kpi-s" id="k-n-s"></p></article>
-    <article class="kpi"><p class="kpi-t">Ven cerrajería en el logo</p><p class="kpi-v" id="k-logo">—</p><p class="kpi-s">eligieron “Servicios de cerrajería”</p></article>
-    <article class="kpi"><p class="kpi-t">Eslogan fácil de recordar</p><p class="kpi-v" id="k-esl">—</p><p class="kpi-s" id="k-esl-s"></p></article>
-    <article class="kpi"><p class="kpi-t">Interés en ver su servicio</p><p class="kpi-v" id="k-int">—</p><p class="kpi-s" id="k-int-s"></p></article>
-  </section>
-
-  <section class="hallazgos" aria-labelledby="t-hall">
-    <h2 id="t-hall">Lo que dicen los datos</h2>
-    <ul id="hallazgos"></ul>
-  </section>
-
-  <section class="rejilla">
-    <article class="tarjeta">
-      <header><p class="num">P2</p><h3>Al ver el logotipo, ¿qué crees que vendemos?</h3></header>
-      <p class="leyenda"><i class="mu naranja"></i>Respuesta correcta <i class="mu gris"></i>Otras respuestas</p>
-      <div class="barras" id="g-logo"></div>
-    </article>
-    <article class="tarjeta">
-      <header><p class="num">P3</p><h3>¿Qué te transmite el logotipo?</h3></header>
-      <p class="nota">Podían elegir hasta 3 · % de personas que eligieron cada opción</p>
-      <div class="barras" id="g-transmite"></div>
-    </article>
-    <article class="tarjeta">
-      <header><p class="num">P1</p><h3>¿Qué te viene a la mente con el nombre “LowKey”?</h3></header>
-      <div class="barras" id="g-nombre"></div>
-    </article>
-    <article class="tarjeta">
-      <header><p class="num">P5</p><h3>¿Qué significa para ti el eslogan?</h3></header>
-      <div class="barras" id="g-significa"></div>
-    </article>
-    <article class="tarjeta">
-      <header><p class="num">P4</p><h3>Del 1 al 5, ¿qué tan fácil es recordar y pronunciar el eslogan?</h3></header>
-      <p class="nota">1 = muy difícil · 5 = muy fácil · % de personas<b id="prom-esl"></b></p>
-      <div class="columnas" id="g-eslogan"></div>
-    </article>
-    <article class="tarjeta">
-      <header><p class="num">P6</p><h3>Del 1 al 5, ¿qué tan interesante es pedir y ver el estado de un servicio desde la página?</h3></header>
-      <p class="leyenda"><i class="mu naranja"></i>Han necesitado cerrajero <i class="mu azul"></i>No han necesitado</p>
-      <div class="columnas doble" id="g-interes"></div>
-      <p class="nota">% dentro de cada grupo · 1 = nada interesante · 5 = muy interesante</p>
-    </article>
-  </section>
-
-  <section class="tarjeta comentarios" aria-labelledby="t-com">
-    <header><h3 id="t-com">Comentarios (simulados)</h3></header>
-    <ul id="comentarios"></ul>
-  </section>
-
-  <section class="tarjeta" aria-labelledby="t-cambios">
-    <header><h3 id="t-cambios">Cambios al formulario</h3></header>
-    <p class="nota">Varias preguntas eran abiertas o ambiguas y no se podían graficar. Así quedaron y por qué.</p>
-    <div class="tabla-scroll">
-      <table class="tabla">
-        <thead><tr><th>N.º</th><th>Pregunta original</th><th>Pregunta nueva</th><th>Motivo</th></tr></thead>
-        <tbody>
-          <tr><td>P1</td><td>¿Qué se te viene a la mente al escuchar nuestro nombre?</td><td>¿Qué te viene a la mente con el nombre “LowKey”? (opción múltiple)</td><td>Era abierta; con opciones se puede contar y comparar.</td></tr>
-          <tr><td>P2</td><td>Al observar nuestro logotipo ¿Qué crees que vendemos?</td><td>Igual, pero con opciones: cerrajería, seguridad para el hogar, ropa, tecnología, no sabría decir.</td><td>Permite medir qué tan claro comunica el logo el giro del negocio.</td></tr>
-          <tr><td>P3</td><td>¿Qué sientes o que transmite leer nuestro logo?</td><td>¿Qué te transmite el logotipo? (elige hasta 3)</td><td>“Leer” un logo no tiene sentido y mezclaba dos preguntas; ahora son atributos medibles.</td></tr>
-          <tr><td>P4</td><td>¿Qué tan fácil te parece recordar y pronunciar nuestro eslogan?</td><td>Del 1 al 5, ¿qué tan fácil es recordar y pronunciar el eslogan?</td><td>Faltaba la escala; se muestra el eslogan para que todos evalúen lo mismo.</td></tr>
-          <tr><td>P5</td><td>¿Que significado le das a nuestro eslogan con tus propias palabras?</td><td>¿Qué significa para ti el eslogan? (opción múltiple)</td><td>Respuesta abierta difícil de agrupar; las opciones salen de las interpretaciones más comunes.</td></tr>
-          <tr><td>P6</td><td>Del 1 al 5 ¿Que tan interesante te parece poder solicitar y ver el estado de un servicio desde la pagina?</td><td>Sin cambios (solo ortografía).</td><td>Ya tenía escala clara.</td></tr>
-          <tr><td>Nueva</td><td>—</td><td>Rango de edad</td><td>Permite filtrar el dashboard por edad.</td></tr>
-          <tr><td>Nueva</td><td>—</td><td>¿Has necesitado un cerrajero en el último año?</td><td>Separa a quien ya vivió el problema de quien no.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="tarjeta" aria-labelledby="t-tabla">
-    <details>
-      <summary><h3 id="t-tabla">Ver todas las respuestas <span id="n-tabla"></span></h3></summary>
-      <div class="tabla-scroll">
-        <table class="tabla datos">
-          <thead><tr><th>#</th><th>Fecha</th><th>Edad</th><th>Necesitó cerrajero</th><th>P1 Nombre</th><th>P2 Logo</th><th>P3 Transmite</th><th>P4</th><th>P5 Eslogan</th><th>P6</th></tr></thead>
-          <tbody id="tabla"></tbody>
-        </table>
-      </div>
-    </details>
-  </section>
-</main>
-
-<footer class="pie">
-  <div class="contenedor">
-    <p>LowKey · Proyecto Integrador I · UT Tijuana · Dashboard de práctica con datos simulados.</p>
-  </div>
-</footer>
+    <p class="pie">LowKey · Proyecto Integrador I · UT Tijuana · Panel de práctica con datos simulados.</p>
+  </main>
+</div>
 
 <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
 <script src="js/dashboard.js"></script>
