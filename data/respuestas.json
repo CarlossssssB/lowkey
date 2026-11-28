@@ -1,0 +1,842 @@
+{
+ "simulado": true,
+ "nota": "Respuestas generadas para una práctica universitaria. No son respuestas reales.",
+ "respuestas": [
+  {
+   "id": 1,
+   "fecha": "2026-11-10 09:39",
+   "edad": "45+",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "Seguridad para el hogar",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 1,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 4,
+   "comentario": "Suena a que son discretos y no hacen ruido."
+  },
+  {
+   "id": 2,
+   "fecha": "2026-11-10 15:35",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 4,
+   "comentario": ""
+  },
+  {
+   "id": 3,
+   "fecha": "2026-11-10 21:47",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Música o entretenimiento",
+   "p2_logo_vende": "Seguridad para el hogar",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Modernidad",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": "El candado del logo deja claro que es cerrajería."
+  },
+  {
+   "id": 4,
+   "fecha": "2026-11-11 01:30",
+   "edad": "25-34",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Confianza"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  },
+  {
+   "id": 5,
+   "fecha": "2026-11-11 04:40",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  },
+  {
+   "id": 6,
+   "fecha": "2026-11-11 05:37",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 1,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 7,
+   "fecha": "2026-11-11 09:34",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Profesionalismo",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 8,
+   "fecha": "2026-11-11 22:16",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Tecnología",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 9,
+   "fecha": "2026-11-12 00:11",
+   "edad": "25-34",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Profesionalismo",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  },
+  {
+   "id": 10,
+   "fecha": "2026-11-12 00:39",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 3,
+   "comentario": "El candado del logo deja claro que es cerrajería."
+  },
+  {
+   "id": 11,
+   "fecha": "2026-11-12 07:09",
+   "edad": "25-34",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  },
+  {
+   "id": 12,
+   "fecha": "2026-11-12 13:19",
+   "edad": "25-34",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad"
+   ],
+   "p4_eslogan_facil": 1,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 4,
+   "comentario": ""
+  },
+  {
+   "id": 13,
+   "fecha": "2026-11-12 14:07",
+   "edad": "35-44",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 4,
+   "comentario": ""
+  },
+  {
+   "id": 14,
+   "fecha": "2026-11-12 18:43",
+   "edad": "45+",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "No lo entendí",
+   "p6_interes_seguimiento": 2,
+   "comentario": ""
+  },
+  {
+   "id": 15,
+   "fecha": "2026-11-13 02:36",
+   "edad": "25-34",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Música o entretenimiento",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Profesionalismo",
+    "Frialdad / distancia"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  },
+  {
+   "id": 16,
+   "fecha": "2026-11-13 04:08",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Nada en particular",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Profesionalismo",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": "Ver el estado del servicio me daría más confianza."
+  },
+  {
+   "id": 17,
+   "fecha": "2026-11-13 10:03",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "No sabría decir",
+   "p3_logo_transmite": [
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 5,
+   "comentario": "Suena a que son discretos y no hacen ruido."
+  },
+  {
+   "id": 18,
+   "fecha": "2026-11-13 11:22",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "No lo entendí",
+   "p6_interes_seguimiento": 4,
+   "comentario": ""
+  },
+  {
+   "id": 19,
+   "fecha": "2026-11-13 12:40",
+   "edad": "35-44",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  },
+  {
+   "id": 20,
+   "fecha": "2026-11-13 22:13",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 5,
+   "comentario": "Me gusta que el precio se vea antes de llamar."
+  },
+  {
+   "id": 21,
+   "fecha": "2026-11-14 06:00",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Música o entretenimiento",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 22,
+   "fecha": "2026-11-14 09:05",
+   "edad": "25-34",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Frialdad / distancia"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  },
+  {
+   "id": 23,
+   "fecha": "2026-11-14 19:54",
+   "edad": "25-34",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Tecnología / apps",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Seguridad"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 24,
+   "fecha": "2026-11-15 01:47",
+   "edad": "25-34",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 25,
+   "fecha": "2026-11-15 03:36",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 26,
+   "fecha": "2026-11-15 05:08",
+   "edad": "45+",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": "Al principio pensé que era una marca de ropa."
+  },
+  {
+   "id": 27,
+   "fecha": "2026-11-15 08:07",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Seguridad para el hogar",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 28,
+   "fecha": "2026-11-16 01:06",
+   "edad": "35-44",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Tecnología / apps",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Confianza"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 29,
+   "fecha": "2026-11-16 01:46",
+   "edad": "35-44",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Nada en particular",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 30,
+   "fecha": "2026-11-16 03:50",
+   "edad": "45+",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Tecnología / apps",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 5,
+   "comentario": "El candado del logo deja claro que es cerrajería."
+  },
+  {
+   "id": 31,
+   "fecha": "2026-11-16 04:21",
+   "edad": "35-44",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Música o entretenimiento",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Profesionalismo",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 4,
+   "comentario": ""
+  },
+  {
+   "id": 32,
+   "fecha": "2026-11-16 11:14",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Música o entretenimiento",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": "Me transmite seriedad, como algo profesional."
+  },
+  {
+   "id": 33,
+   "fecha": "2026-11-16 13:51",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Nada en particular",
+   "p2_logo_vende": "Seguridad para el hogar",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 4,
+   "comentario": "Me gusta que el precio se vea antes de llamar."
+  },
+  {
+   "id": 34,
+   "fecha": "2026-11-16 16:05",
+   "edad": "25-34",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "No sabría decir",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": "Me gusta que el precio se vea antes de llamar."
+  },
+  {
+   "id": 35,
+   "fecha": "2026-11-16 18:57",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": "El eslogan se pega, pero en inglés cuesta a algunos."
+  },
+  {
+   "id": 36,
+   "fecha": "2026-11-17 01:07",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Modernidad",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 2,
+   "comentario": ""
+  },
+  {
+   "id": 37,
+   "fecha": "2026-11-17 03:47",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad"
+   ],
+   "p4_eslogan_facil": 1,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 5,
+   "comentario": "Los colores oscuros se ven elegantes, pero un poco fríos."
+  },
+  {
+   "id": 38,
+   "fecha": "2026-11-17 17:55",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Seguridad para el hogar",
+   "p3_logo_transmite": [
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 4,
+   "comentario": "Ver el estado del servicio me daría más confianza."
+  },
+  {
+   "id": 39,
+   "fecha": "2026-11-17 19:47",
+   "edad": "35-44",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Profesionalismo",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 4,
+   "comentario": ""
+  },
+  {
+   "id": 40,
+   "fecha": "2026-11-18 09:08",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "Tecnología",
+   "p3_logo_transmite": [
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 4,
+   "comentario": "Los colores oscuros se ven elegantes, pero un poco fríos."
+  },
+  {
+   "id": 41,
+   "fecha": "2026-11-19 00:55",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  },
+  {
+   "id": 42,
+   "fecha": "2026-11-19 03:15",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Profesionalismo",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 5,
+   "comentario": "Me transmite seriedad, como algo profesional."
+  },
+  {
+   "id": 43,
+   "fecha": "2026-11-19 05:28",
+   "edad": "35-44",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "No sabría decir",
+   "p3_logo_transmite": [
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "No lo entendí",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 44,
+   "fecha": "2026-11-19 10:14",
+   "edad": "35-44",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 45,
+   "fecha": "2026-11-19 23:49",
+   "edad": "35-44",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 4,
+   "comentario": ""
+  },
+  {
+   "id": 46,
+   "fecha": "2026-11-20 15:01",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 5,
+   "comentario": ""
+  },
+  {
+   "id": 47,
+   "fecha": "2026-11-20 23:56",
+   "edad": "45+",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "No sabría decir",
+   "p3_logo_transmite": [
+    "Seguridad"
+   ],
+   "p4_eslogan_facil": 2,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": "Los colores oscuros se ven elegantes, pero un poco fríos."
+  },
+  {
+   "id": 48,
+   "fecha": "2026-11-21 01:16",
+   "edad": "18-24",
+   "necesito_cerrajero": "Sí",
+   "p1_nombre": "Música o entretenimiento",
+   "p2_logo_vende": "Seguridad para el hogar",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Modernidad",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 5,
+   "comentario": "Suena a que son discretos y no hacen ruido."
+  },
+  {
+   "id": 49,
+   "fecha": "2026-11-21 11:19",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Seguridad / cerraduras",
+   "p2_logo_vende": "Ropa o accesorios",
+   "p3_logo_transmite": [
+    "Profesionalismo"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 5,
+   "comentario": "Ver el estado del servicio me daría más confianza."
+  },
+  {
+   "id": 50,
+   "fecha": "2026-11-21 14:45",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Discreción / bajo perfil",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Seguridad",
+    "Modernidad",
+    "Discreción"
+   ],
+   "p4_eslogan_facil": 5,
+   "p5_eslogan_significa": "Discreción y confianza",
+   "p6_interes_seguimiento": 4,
+   "comentario": "Los colores oscuros se ven elegantes, pero un poco fríos."
+  },
+  {
+   "id": 51,
+   "fecha": "2026-11-21 20:59",
+   "edad": "35-44",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Una marca de ropa",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Confianza",
+    "Seguridad",
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 3,
+   "p5_eslogan_significa": "Protección / tener todo cerrado",
+   "p6_interes_seguimiento": 3,
+   "comentario": "Suena a que son discretos y no hacen ruido."
+  },
+  {
+   "id": 52,
+   "fecha": "2026-11-21 21:55",
+   "edad": "18-24",
+   "necesito_cerrajero": "No",
+   "p1_nombre": "Música o entretenimiento",
+   "p2_logo_vende": "Servicios de cerrajería",
+   "p3_logo_transmite": [
+    "Modernidad"
+   ],
+   "p4_eslogan_facil": 4,
+   "p5_eslogan_significa": "Estilo relajado, sin presumir",
+   "p6_interes_seguimiento": 3,
+   "comentario": ""
+  }
+ ]
+}
