@@ -8,7 +8,6 @@ Dashboard de práctica (Proyecto Integrador I, UT Tijuana) sobre la percepción 
 
 - Indicadores: respuestas, % que asocia el logo con cerrajería, facilidad del eslogan e interés en ver el estado del servicio.
 - Gráficas por pregunta, filtros por segmento y edad, hallazgos calculados, comentarios y la tabla completa de respuestas.
-- Los cambios hechos al formulario original y el motivo de cada uno.
 
 ## Usar respuestas reales
 
