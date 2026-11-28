@@ -2,7 +2,7 @@
 
 Dashboard de práctica (Proyecto Integrador I, UT Tijuana) sobre la percepción de la marca y la web de LowKey, cerrajería en Tijuana.
 
-> **Datos simulados.** Las 15 respuestas de `data/respuestas.json` se generaron para el ejercicio. No son respuestas de personas reales.
+> Actividad de clase. Las 15 respuestas de `data/respuestas.json` son datos de ejemplo.
 
 ## Qué muestra
 
@@ -13,7 +13,7 @@ Dashboard de práctica (Proyecto Integrador I, UT Tijuana) sobre la percepción 
 
 1. En Google Forms: **Respuestas → Ver en Hojas de cálculo** y descarga el CSV.
 2. Convierte cada fila al formato de `data/respuestas.json` (mismos nombres de campo) y cambia `"simulado"` a `false`.
-3. Quita el aviso de "Datos simulados" en `index.html`.
+3. Cambia la nota del pie de página en `index.html`.
 
 ## Verlo en local
 
