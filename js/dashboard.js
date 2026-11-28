@@ -164,7 +164,9 @@
       const noEnt = contar(f, 'p5_eslogan_significa', OPC.p5).find((x) => x.op === 'No lo entendí');
       const items = [
         `El logo comunica el giro: <b>${pct(logo, n)} %</b> cree que vendemos servicios de cerrajería.`,
-        `El nombre se asocia sobre todo con <b>${nombre[0].op.toLowerCase()}</b> (${nombre[0].p} %), pero <b>${ropa.p} %</b> lo confunde con una marca de ropa.`,
+        nombre[0].op === 'Una marca de ropa'
+          ? `Alerta: la asociación más común del nombre es <b>una marca de ropa</b> (${ropa.p} %); le sigue <b>${nombre[1].op.toLowerCase()}</b> (${nombre[1].p} %).`
+          : `El nombre se asocia sobre todo con <b>${nombre[0].op.toLowerCase()}</b> (${nombre[0].p} %), pero <b>${ropa.p} %</b> lo confunde con una marca de ropa.`,
         `El eslogan se recuerda bien (<b>${fmt1(prom(esl))} / 5</b>), aunque <b>${noEnt.p} %</b> no entendió su significado.`,
       ];
       if (si.length && no.length) items.push(`Quien ya necesitó un cerrajero valora más ver el estado del servicio: <b>${fmt1(prom(si))}</b> contra <b>${fmt1(prom(no))}</b> de quien no.`);

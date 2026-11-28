@@ -2,7 +2,7 @@
 
 Dashboard de práctica (Proyecto Integrador I, UT Tijuana) sobre la percepción de la marca y la web de LowKey, cerrajería en Tijuana.
 
-> **Datos simulados.** Las 52 respuestas de `data/respuestas.json` se generaron para el ejercicio. No son respuestas de personas reales.
+> **Datos simulados.** Las 15 respuestas de `data/respuestas.json` se generaron para el ejercicio. No son respuestas de personas reales.
 
 ## Qué muestra
 
